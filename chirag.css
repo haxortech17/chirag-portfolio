@@ -1444,3 +1444,99 @@ main > .hero.page-section.active {
         grid-template-columns: 1fr;
     }
 }
+
+/* MY CERTIFICATES SECTION */
+
+.certificates {
+    width: 100%;
+    padding: 50px 4%;
+}
+
+.certificates .pdf-library {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.certificates .pdf-card {
+    padding: 30px;
+    text-align: center;
+    background: linear-gradient(145deg, #031526, #01060c);
+    border: 1px solid rgba(0, 234, 255, 0.35);
+    border-radius: 14px;
+    transition: 0.4s ease;
+}
+
+.certificates .pdf-card:hover {
+    transform: translateY(-8px);
+    border-color: #00eaff;
+    box-shadow: 0 0 25px rgba(0, 234, 255, 0.3);
+}
+
+.certificates .pdf-card > i {
+    font-size: 42px;
+    color: #00eaff;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 10px #00eaff);
+}
+
+.certificates .pdf-card h3 {
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.certificates .pdf-card p {
+    color: #9eb4c9;
+    margin-bottom: 25px;
+}
+
+.certificates .pdf-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.certificates .pdf-actions a {
+    padding: 12px 17px;
+    color: #00eaff;
+    text-decoration: none;
+    border: 1px solid #00eaff;
+    border-radius: 7px;
+    background: rgba(0, 234, 255, 0.06);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    transition: 0.3s;
+    animation: certificateGlow 2s infinite alternate;
+}
+
+.certificates .pdf-actions a:hover {
+    background: #00eaff;
+    color: #000;
+    box-shadow: 0 0 20px #00eaff;
+}
+
+.certificates .pdf-actions a:last-child:hover {
+    background: #a855f7;
+    border-color: #a855f7;
+    color: white;
+    box-shadow: 0 0 20px #a855f7;
+}
+
+@keyframes certificateGlow {
+    from {
+        box-shadow: 0 0 4px rgba(0,234,255,0.2);
+    }
+    to {
+        box-shadow: 0 0 14px rgba(0,234,255,0.5);
+    }
+}
+
+@media(max-width: 768px) {
+    .certificates .pdf-library {
+        grid-template-columns: 1fr;
+    }
+}
