@@ -1540,3 +1540,165 @@ main > .hero.page-section.active {
         grid-template-columns: 1fr;
     }
 }
+
+/* =================================
+   YOUTUBE CHANNEL SHOWCASE
+================================= */
+
+.youtube-section {
+    width: 100%;
+    padding: 50px 5%;
+}
+
+.youtube-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.youtube-card {
+    position: relative;
+    padding: 35px 25px;
+    text-align: center;
+    background: linear-gradient(
+        145deg,
+        #100812,
+        #03060d
+    );
+
+    border: 1px solid rgba(255, 0, 55, 0.35);
+    border-radius: 16px;
+    transition: 0.4s ease;
+    overflow: hidden;
+}
+
+.youtube-card:hover {
+    transform: translateY(-9px);
+    border-color: #ff1744;
+
+    box-shadow:
+        0 0 15px rgba(255, 23, 68, 0.35),
+        0 0 35px rgba(255, 23, 68, 0.15);
+}
+
+/* YOUTUBE ICON */
+
+.youtube-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 0, 55, 0.1);
+    border: 1px solid #ff1744;
+    border-radius: 18px;
+
+    box-shadow: 0 0 18px rgba(255, 23, 68, 0.3);
+    transition: 0.4s;
+}
+
+.youtube-icon i {
+    font-size: 42px;
+    color: #ff1744;
+    filter: drop-shadow(0 0 10px #ff1744);
+}
+
+.youtube-card:hover .youtube-icon {
+    transform: scale(1.1);
+    background: #ff1744;
+}
+
+.youtube-card:hover .youtube-icon i {
+    color: white;
+}
+
+/* CHANNEL LABEL */
+
+.channel-label {
+    display: inline-block;
+    color: #ff496b;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+/* CHANNEL TITLE */
+
+.youtube-card h3 {
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.youtube-card p {
+    color: #aab7c8;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+/* VISIT CHANNEL BUTTON */
+
+.youtube-card > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 22px;
+
+    color: #ff1744;
+    background: rgba(255, 23, 68, 0.08);
+
+    border: 1px solid #ff1744;
+    border-radius: 7px;
+
+    text-decoration: none;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: 0.35s;
+    animation: youtubeGlow 2s infinite alternate;
+}
+
+.youtube-card > a:hover {
+    color: white;
+    background: #ff1744;
+
+    box-shadow:
+        0 0 12px #ff1744,
+        0 0 30px rgba(255, 23, 68, 0.6);
+
+    transform: scale(1.05);
+}
+
+/* GLOW ANIMATION */
+
+@keyframes youtubeGlow {
+    from {
+        box-shadow: 0 0 4px rgba(255, 23, 68, 0.2);
+    }
+
+    to {
+        box-shadow: 0 0 15px rgba(255, 23, 68, 0.55);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+    .youtube-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .youtube-card {
+        padding: 30px 18px;
+    }
+}
